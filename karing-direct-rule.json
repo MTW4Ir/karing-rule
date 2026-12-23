@@ -3,29 +3,13 @@
   "rules": [
     {
       "outbound": "direct",
-      "name": "歌曲宝直连",
-      "switch": true,
-      "or": false,
-      "domain_suffix": [
-        "gequbao.com",
-        "aizhantj.com"
-      ]
-    },
-    {
-      "outbound": "direct",
-      "name": "WorldFirst直连",
-      "switch": true,
-      "or": false,
-      "domain_suffix": [
-        "worldfirst.com"
-      ]
-    },
-    {
-      "outbound": "direct",
       "name": "域名直连",
       "switch": true,
       "or": false,
       "domain_suffix": [
+        "gequbao.com",
+        "worldfirst.com",
+        "aizhantj.com",
         "hifini.net",
         "yxxq35.cc",
         "zhuiying5.cc",
@@ -41,21 +25,13 @@
     },
     {
       "outbound": "direct",
-      "name": "歌曲宝直连-关键词兜底",
+      "name": "其他关键字直连",
       "switch": false,
       "or": false,
       "domain_keyword": [
+        "hifini",
+        "yikeguoji",
         "gequbao",
-        "yikeguoji"
-      ]
-    },
-    {
-      "outbound": "direct",
-      "name": "其他关键字直接",
-      "switch": false,
-      "or": false,
-      "domain_keyword": [
-        "hifini"
       ]
     }
   ]
